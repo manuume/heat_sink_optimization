@@ -1,0 +1,10 @@
+pandas
+numpy
+gmsh
+scikit-fem
+meshio
+tqdm
+lightgbm
+matplotlib
+scikit-learn
+geneticalgorithm

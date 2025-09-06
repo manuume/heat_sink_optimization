@@ -1,0 +1,10 @@
+heatsink_data.csv
+heatsink.msh
+model.joblib
+_pycache__/
+# Ignore the Python virtual environment
+heat_sink/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
